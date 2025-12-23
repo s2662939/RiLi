@@ -1,0 +1,14 @@
+name: Build and Deploy Static Site
+on: [push]
+jobs:
+  build-and-push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+      - name: Build Docker image
+        run: docker build -t s2662939/RiLi:latest .
+      - name: Push Docker image
+        run: |
+          docker login -u ${{ secrets.samge_ts@qq.com }} -p ${{ secrets.Sam,ge.503319 }}
+          docker push my-docker-username/my-static-site:latest
