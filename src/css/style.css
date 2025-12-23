@@ -1,0 +1,90 @@
+body {overflow: hidden;}
+*{margin: 0;padding: 0;}
+@charset "utf-8";
+@font-face {
+	font-family:"ByLz.Vip";
+	src:url("ByLz.Vip.woff2") format("woff2"),url("/ByLz.Vip.woff") format("woff"),/* chrome,firefox */
+        url("ByLz.Vip.ttf") format("truetype"),/* chrome,Android,iOS 4.2+*/
+        url("ByLz.Vip.eot") format("embedded-opentype"),/* IE9*/
+        url("ByLz.Vip.svg") format("svg"),/* iOS 4.1- */
+        url("ByLz.Vip.otf") format("opentype");
+}
+/*==============全局============*/
+.TS_icon {
+	font-family:"ByLz.Vip" !important;
+	display:inline-block;
+	font:normal normal normal 14px/1 FontAwesome;
+	font-size:inherit;
+	text-rendering:auto;
+	-webkit-font-smoothing:antialiased;
+	-moz-osx-font-smoothing:grayscale;
+}
+i,em,span {font-weight:normal;font-style:normal;}
+/*==============RiLi日历============*/
+.TS-RiLi {font-size: 0.6rem;line-height: -2rem;letter-spacing: 0.05rem;text-align: center;}
+#TS-date {padding: 0.02rem 0 0 0;list-style: none;line-height: 1.1rem;}
+#TS-date00,#TS-date02,#TS-date04,#TS-date06,#TS-date08,#TS-date10,#TS-date90,#TS-date93,#TS-date96,#TS-date98 {color: #ADADAD;}
+#TS-date01,#TS-date03,#TS-date05,#TS-date07,#TS-date09,#TS-date11 {color: #7B7B7B;}
+#TS-date90:before {content: "\f042";;}
+#TS-date90:hover::before {content: "\f043";}
+#TS-date93:before {content: "\f229";}
+#TS-date93:hover::before {content: "\f230";}
+#TS-date96:before {content: "\f044";}
+#TS-date96:hover::before {content: "\f045";}
+#TS-date98:before {content: "\f145";}
+#TS-date98:hover::before {content: "\f144";}
+	#TS-wrapper {
+	display: -moz-flex;
+	display: -webkit-flex;
+	display: -ms-flex;
+	display: flex;
+	-moz-flex-direction: column;
+	-webkit-flex-direction: column;
+	-ms-flex-direction: column;
+	flex-direction: column;
+	-moz-align-items: center;
+	-webkit-align-items: center;
+	-ms-align-items: center;
+	align-items: center;
+	-moz-justify-content: space-between;
+	-webkit-justify-content: space-between;
+	-ms-justify-content: space-between;
+	justify-content: space-between;
+	position: relative;
+	min-height: 50vh;
+	width: 100%;
+	padding: 1rem 2rem;
+	z-index: 1;
+
+	font-style: normal;
+	font-weight: 300;
+	font-size: 1rem;
+	line-height: 1.65;
+	top: -0rem;
+	.TS-RiLi {font-size: 0.6rem;line-height: -2rem;letter-spacing: 0.05rem;text-align: center;}
+#TS-date {padding: 0.02rem 0 0 0;list-style: none;line-height: 1.1rem;}
+#TS-date00,#TS-date02,#TS-date04,#TS-date06,#TS-date08,#TS-date10,#TS-date90,#TS-date93,#TS-date96,#TS-date98 {color: #ADADAD;}
+#TS-date01,#TS-date03,#TS-date05,#TS-date07,#TS-date09,#TS-date11 {color: #7B7B7B;}
+#TS-date90:before {content: "\f042";;}
+#TS-date90:hover::before {content: "\f043";}
+#TS-date93:before {content: "\f229";}
+#TS-date93:hover::before {content: "\f230";}
+#TS-date96:before {content: "\f044";}
+#TS-date96:hover::before {content: "\f045";}
+#TS-date98:before {content: "\f145";}
+#TS-date98:hover::before {content: "\f144";}
+}
+
+
+#TS-wrapper:before { content: ''; display: block; }
+
+@media screen and (max-width: 1680px) {
+	#TS-wrapper { padding: 3rem 2rem; }
+}
+
+@media screen and (max-width: 736px) {
+	#TS-wrapper { padding: 2rem 1rem; }
+}
+@media screen and (max-width: 480px) {
+	#TS-wrapper { padding: 1rem; }
+}
