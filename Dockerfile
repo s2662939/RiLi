@@ -4,5 +4,5 @@ FROM nginx:alpine
 COPY src/ /usr/share/nginx/html/
 # 暴露容器的80端口，以便外部可以访问
 EXPOSE 80
-# 启动Nginx服务器（alpine镜像中nginx命令的路径可能是/usr/sbin/nginx）
+# 启动Nginx服务器
 CMD ["nginx", "-g", "daemon off;"]
